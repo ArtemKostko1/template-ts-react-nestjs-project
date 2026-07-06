@@ -1,0 +1,19 @@
+{
+  "name": "@template-ts-react-nestjs-project/typescript-config",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "publishConfig": {
+    "access": "restricted"
+  },
+  "exports": {
+    "./base.json": "./base.json",
+    "./react-library.json": "./react-library.json",
+    "./nestjs.json": "./nestjs.json"
+  },
+  "files": [
+    "base.json",
+    "react-library.json",
+    "nestjs.json"
+  ]
+}

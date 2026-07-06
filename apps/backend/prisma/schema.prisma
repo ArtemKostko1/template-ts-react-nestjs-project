@@ -1,0 +1,42 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model Role {
+  id        Int      @id @default(autoincrement())
+  code      String   @unique
+  name      String
+
+  users     User[]
+
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@map("roles")
+}
+
+
+
+model User {
+  id           Int       @id @default(autoincrement())
+  username     String    @unique
+  fullName     String    @map("fullname")
+  passwordHash String    @map("password_hash")
+  roleId       Int       @map("role_id")
+  phoneNumber  String    @map("phone_number")
+  status       Boolean   @default(true)
+  insertedAt   DateTime  @default(now()) @map("inserted_at")
+  updatedAt    DateTime  @updatedAt @map("updated_at")
+  deletedAt    DateTime? @map("deleted_at")
+
+  role         Role      @relation(fields: [roleId], references: [id])
+
+  @@map("users")
+}

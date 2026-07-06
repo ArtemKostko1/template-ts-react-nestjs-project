@@ -1,0 +1,13 @@
+{
+  "name": "@template-ts-react-nestjs-project/prettier-config",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "index.json",
+  "files": [
+    "index.json"
+  ],
+  "devDependencies": {
+    "prettier": "^3.7.4"
+  }
+}

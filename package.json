@@ -1,0 +1,27 @@
+{
+  "name": "template-ts-react-nestjs-project",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "lint:fix": "turbo run lint:fix",
+    "test": "turbo run test",
+    "test:e2e": "turbo run test:e2e",
+    "format": "prettier --write \"**/*.{ts,tsx,json,md,yaml}\" --ignore-path .gitignore",
+    "format:check": "prettier --check \"**/*.{ts,tsx,json,md,yaml}\" --ignore-path .gitignore",
+    "clean": "turbo run clean && rm -rf node_modules"
+  },
+  "devDependencies": {
+    "@template-ts-react-nestjs-project/prettier-config": "workspace:*",
+    "prettier": "^3.7.4",
+    "turbo": "^2.10.2",
+    "typescript": "^5.5.0"
+  },
+  "prettier": "@template-ts-react-nestjs-project/prettier-config",
+  "packageManager": "pnpm@9.0.0",
+  "engines": {
+    "node": ">=22.18.0",
+    "pnpm": ">=9.0.0"
+  }
+}

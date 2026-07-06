@@ -1,0 +1,33 @@
+# dependencies
+node_modules
+
+# turbo
+.turbo
+
+# env — секреты не должны попасть в git
+.env
+apps/*/.env
+!apps/*/.env.example
+
+# build outputs
+dist
+build
+.next
+
+# test
+coverage
+
+# Prisma
+apps/backend/prisma/*.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# editors
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln

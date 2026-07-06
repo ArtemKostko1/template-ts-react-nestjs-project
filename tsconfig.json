@@ -1,0 +1,8 @@
+{
+  "extends": "./packages/typescript-config/base.json",
+  "compilerOptions": {
+    "baseUrl": "."
+  },
+  "files": [],
+  "exclude": ["node_modules", "**/dist", "**/build", "**/.next"]
+}
