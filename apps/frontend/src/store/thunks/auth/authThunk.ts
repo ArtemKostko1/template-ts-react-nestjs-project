@@ -3,7 +3,7 @@ import AuthService from '@/api/AuthService';
 import type { AuthResponse } from '@/types/auth';
 
 export interface LoginCredentials {
-  username: string;
+  email: string;
   password: string;
 }
 

@@ -26,7 +26,7 @@ model Role {
 
 model User {
   id           Int       @id @default(autoincrement())
-  username     String    @unique
+  email        String    @unique
   fullName     String    @map("fullname")
   passwordHash String    @map("password_hash")
   roleId       Int       @map("role_id")

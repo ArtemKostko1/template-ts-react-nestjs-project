@@ -1,6 +1,6 @@
 export type TemplateRole = { code: string; name: string };
 export type TemplateUser = {
-  username: string;
+  email: string;
   fullName: string;
   phoneNumber: string;
   password: string;
@@ -18,28 +18,28 @@ export const templateData = {
 
   users: [
     {
-      username: 'admin',
+      email: 'admin',
       fullName: 'Сидоров Сидор Сидорович',
       phoneNumber: '0000',
       password: 'password123',
       roleCode: 'ADMIN',
     },
     {
-      username: 'master',
+      email: 'master',
       fullName: 'Смирнов Смирон Смирнович',
       phoneNumber: '0000',
       password: 'password123',
       roleCode: 'MASTER',
     },
     {
-      username: 'major',
+      email: 'major',
       fullName: 'Иванов Иван Иванович',
       phoneNumber: '0000',
       password: 'password123',
       roleCode: 'MAJOR',
     },
     {
-      username: 'user',
+      email: 'user',
       fullName: 'Петров Петр Петрович',
       phoneNumber: '0000',
       password: 'password123',

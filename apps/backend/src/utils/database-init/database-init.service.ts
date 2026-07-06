@@ -68,7 +68,7 @@ export class DatabaseInitService implements OnModuleInit {
     const passwordHash = await bcrypt.hash(user.password, 10);
     await tx.user.create({
       data: {
-        username: user.username,
+        email: user.email,
         fullName: user.fullName,
         passwordHash,
         roleId: role.id,

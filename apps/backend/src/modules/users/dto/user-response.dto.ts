@@ -11,7 +11,7 @@ export class UserResponseDto {
   @ApiProperty({ example: 'user' })
   @IsEmail()
   @IsNotEmpty()
-  username!: string;
+  email!: string;
 
   @ApiProperty({ example: 'Иванов Иван Иванович' })
   @IsString()

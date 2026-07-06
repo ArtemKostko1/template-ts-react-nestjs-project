@@ -20,7 +20,7 @@ const LoginPage: React.FC = () => {
     formState: { errors },
   } = useForm<LoginCredentials>({
     resolver: yupResolver(loginSchema),
-    defaultValues: { username: '', password: '' },
+    defaultValues: { email: '', password: '' },
   });
 
   const onSubmit = async (data: LoginCredentials) => {
@@ -37,9 +37,9 @@ const LoginPage: React.FC = () => {
         fullWidth
         label="Email"
         margin="normal"
-        {...register('username')}
-        error={!!errors.username}
-        helperText={errors.username?.message}
+        {...register('email')}
+        error={!!errors.email}
+        helperText={errors.email?.message}
       />
       <TextField
         fullWidth

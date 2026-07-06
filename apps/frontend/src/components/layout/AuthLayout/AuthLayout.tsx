@@ -26,7 +26,7 @@ const AuthLayout: React.FC = () => {
         </Box>
         <Paper elevation={3} sx={{ p: 4 }}>
           <Typography variant="h5" align="center" gutterBottom>
-            Storage — вход
+            Вход
           </Typography>
           <Outlet />
         </Paper>

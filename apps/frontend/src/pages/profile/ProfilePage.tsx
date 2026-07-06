@@ -11,9 +11,9 @@ const ProfilePage: React.FC = () => {
         Профиль
       </Typography>
       <Typography>Email: {user.email}</Typography>
-      <Typography>ID роли: {user.roleId}</Typography>
       {user.role && (
         <>
+          <Typography>ID роли: {user.role.id}</Typography>
           <Typography>Код роли: {user.role.code}</Typography>
           <Typography>Название: {user.role.name}</Typography>
         </>

@@ -31,16 +31,16 @@ export class UsersService {
     await this.rolesService.findByIdOrThrow(dto.roleId);
 
     const existing = await this.prisma.user.findUnique({
-      where: { username: dto.username },
+      where: { email: dto.email },
     });
     if (existing) {
-      throw new ConflictException('Пользователь с таким username уже существует');
+      throw new ConflictException('Пользователь с таким email уже существует');
     }
 
     const passwordHash = await bcrypt.hash(dto.password, 10);
     const user = await this.prisma.user.create({
       data: {
-        username: dto.username,
+        email: dto.email,
         fullName: dto.fullName,
         passwordHash,
         roleId: dto.roleId,
@@ -61,10 +61,10 @@ export class UsersService {
     return this.mapToUserResponse(user);
   }
 
-  /** Поиск пользователя по username для авторизации (с passwordHash). */
-  async findByUsernameForAuth(username: string) {
+  /** Поиск пользователя по email для авторизации (с passwordHash). */
+  async findByUsernameForAuth(email: string) {
     return this.prisma.user.findUnique({
-      where: { username },
+      where: { email },
       include: { role: true },
     });
   }

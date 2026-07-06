@@ -3,7 +3,7 @@ import type { Prisma } from '@prisma/client';
 /** Поля пользователя для ответов API (без passwordHash). */
 export const userProfileFields = {
   id: true,
-  username: true,
+  email: true,
   fullName: true,
   phoneNumber: true,
   status: true,

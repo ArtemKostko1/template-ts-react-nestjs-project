@@ -15,7 +15,7 @@ export class CreateUserDto {
   @IsEmail()
   @IsNotEmpty()
   @MinLength(3)
-  username!: string;
+  email!: string;
 
   @ApiProperty({ example: 'Волков Иван Николаевич' })
   @IsString()

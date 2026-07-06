@@ -22,7 +22,7 @@ export class JwtStrategy extends PassportStrategy(Strategy) {
   async validate(payload: JwtPayload): Promise<JwtPayload> {
     const user = await this.prisma.user.findFirst({
       where: { id: payload.sub, status: true, ...activeUserWhere },
-      select: { id: true, username: true, roleId: true },
+      select: { id: true, email: true, roleId: true },
     });
 
     if (!user) {
@@ -31,7 +31,7 @@ export class JwtStrategy extends PassportStrategy(Strategy) {
 
     return {
       sub: user.id,
-      username: user.username,
+      email: user.email,
       roleId: user.roleId,
     };
   }

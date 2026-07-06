@@ -10,7 +10,7 @@ export class TokenService {
   buildPayload(user: JwtPayload): JwtPayload {
     return {
       sub: user.sub,
-      username: user.username,
+      email: user.email,
       roleId: user.roleId,
     };
   }

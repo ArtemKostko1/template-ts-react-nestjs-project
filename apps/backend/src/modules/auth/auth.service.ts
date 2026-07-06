@@ -15,7 +15,7 @@ export class AuthService {
   ) {}
 
   async login(dto: LoginDto): Promise<AuthResponseDto> {
-    const user = await this.usersService.findByUsernameForAuth(dto.username);
+    const user = await this.usersService.findByUsernameForAuth(dto.email);
 
     if (!user || !user.status || user.deletedAt !== null) {
       throw new UnauthorizedException('Неверное имя пользователя или пароль');
@@ -28,7 +28,7 @@ export class AuthService {
 
     const accessToken = await this.tokenService.createAccessToken({
       sub: user.id,
-      username: user.username,
+      email: user.email,
       roleId: user.roleId,
     });
 
