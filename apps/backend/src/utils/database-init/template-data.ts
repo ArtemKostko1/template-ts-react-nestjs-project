@@ -18,30 +18,30 @@ export const templateData = {
 
   users: [
     {
-      email: 'admin',
+      email: 'admin@gmail.com',
       fullName: 'Сидоров Сидор Сидорович',
-      phoneNumber: '0000',
+      phoneNumber: '+375290000000',
       password: 'password123',
       roleCode: 'ADMIN',
     },
     {
-      email: 'master',
+      email: 'master@gmail.com',
       fullName: 'Смирнов Смирон Смирнович',
-      phoneNumber: '0000',
+      phoneNumber: '+375290000000',
       password: 'password123',
       roleCode: 'MASTER',
     },
     {
-      email: 'major',
+      email: 'major@gmail.com',
       fullName: 'Иванов Иван Иванович',
-      phoneNumber: '0000',
+      phoneNumber: '+375290000000',
       password: 'password123',
       roleCode: 'MAJOR',
     },
     {
-      email: 'user',
+      email: 'user@gmail.com',
       fullName: 'Петров Петр Петрович',
-      phoneNumber: '0000',
+      phoneNumber: '+375290000000',
       password: 'password123',
       roleCode: 'USER',
     },
