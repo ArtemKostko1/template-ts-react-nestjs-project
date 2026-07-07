@@ -31,3 +31,7 @@ Thumbs.db
 *.ntvs*
 *.njsproj
 *.sln
+
+# git
+gitssh
+gitssh.pub
